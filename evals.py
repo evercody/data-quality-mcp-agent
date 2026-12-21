@@ -31,6 +31,12 @@ TEST_CASES = [
         "csv_data": "run_id,run_date,rows\n40,2026-12-18,100\n41,12/19/2026,200",
         "must_include": ["41", "date"],
         "must_not_include": []
+    },
+    {
+        "name": "Case 5: Duration Outlier Spike",
+        "csv_data": "run_id,status,duration_sec\n50,SUCCESS,45\n51,WARNING,9999",
+        "must_include": ["51", "9999"],
+        "must_not_include": ["50"]
     }
 ]
 
