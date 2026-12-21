@@ -1,0 +1,16 @@
+run_id,pipeline_name,run_date,rows_processed,duration_sec,status,error_msg
+101,weather_ingest,2026-12-15,45000,120,SUCCESS,
+102,sales_sync,2026-12-15,12300,45,SUCCESS,
+103,inventory_load,2026-12-15,8900,30,SUCCESS,
+102,sales_sync,2026-12-15,12300,45,SUCCESS,
+104,weather_ingest,12/16/2026,0,300,FAILED,Timeout on page 1
+105,sales_sync,2026-12-16,,50,FAILED,Null pointer in transform
+106,inventory_load,2026-12-16,9100,-15,SUCCESS,
+107,weather_ingest,2026-12-17,46200,118,SUCCESS,
+108,sales_sync,2026-12-17,12500,48,SUCCESS,
+109,customer_dim,2026-12-17,500,9999,WARNING,Slow query threshold exceeded
+109,customer_dim,2026-12-17,500,9999,WARNING,Slow query threshold exceeded
+110,inventory_load,2026-12-18,0,12,FAILED,Connection refused
+111,weather_ingest,2026-12-18,45800,122,SUCCESS,
+112,sales_sync,2026-12-18,12450,47,SUCCESS,
+113,customer_dim,2026-12-18,-50,25,SUCCESS,
