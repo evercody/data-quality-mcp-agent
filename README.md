@@ -21,3 +21,6 @@ A hands-on exploration of end-to-end AI agent patterns using Python, the **Googl
 4. Run the MCP Agent or Evals:
    `python mcp_agent.py`
    `python evals.py`
+
+---
+*Built while mastering Python agents, MCP v2, and automated LLM evals.*
